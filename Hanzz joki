@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joki Blox Fruit Terpercaya</title>
+<style>
+body { font-family: Arial; background: #0a0a0a; color: white; text-align: center; padding: 20px; }
+h1 { color: #00ff88; }
+.card { background: #1a1a1a; padding: 20px; margin: 15px; border-radius: 12px; border: 2px solid #00ff88; }
+.harga { font-size: 24px; color: #00ff88; font-weight: bold; }
+.btn { background: #00ff88; color: black; padding: 12px 25px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block; margin-top: 10px; }
+</style>
+</head>
+<body>
+<h1>🍎 JOKI BLOX FRUIT 🍎</h1>
+<p>Proses Cepat | Amanah | Bergaransi</p>
+
+<div class="card">
+<h2>PAKET FRUIT HUNT</h2>
+<p>Joki cari buah spawn + simpan</p>
+<p class="harga">Mulai Rp 10.000</p>
+<a class="btn" href="https://wa.me/62812XXXXXXX?text=Halo mau joki fruit hunt">Pesan WA</a>
+</div>
+
+<div class="card">
+<h2>PAKET LEVELING</h2>
+<p>1-700 | 700-1500 | Max Level</p>
+<p class="harga">Mulai Rp 25.000</p>
+<a class="btn" href="https://wa.me/62812XXXXXXX?text=Halo mau joki leveling">Pesan WA</a>
+</div>
+
+<div class="card">
+<h2>PAKET MONEY + FRAGMENT</h2>
+<p>Beli & Farm Beli & Money</p>
+<p class="harga">100jt = Rp 15.000</p>
+<a class="btn" href="https://wa.me/62812XXXXXXX?text=Halo mau joki money">Pesan WA</a>
+</div>
+
+<p style="margin-top:30px">© 2026 Joki Blox Fruit Amanah</p>
+</body>
+</html>
